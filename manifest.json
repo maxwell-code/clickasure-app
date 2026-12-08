@@ -1,0 +1,12 @@
+{
+  "name": "Clickasure",
+  "short_name": "Clickasure",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1C2836",
+  "theme_color": "#1C2836",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
